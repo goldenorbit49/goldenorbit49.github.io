@@ -1,0 +1,796 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>长得又丑又猥琐怎么办_如何改善外貌与气质_自卑外貌调整方法</title>
+<meta name="description" content="长得又丑又猥琐怎么办？从体态、表情、穿搭、护肤、发型到内在训练，系统梳理可落地的外貌与气质改善方案，帮助你重建自信与社交状态。">
+<meta name="keywords" content="长得又丑又猥琐怎么办,改善外貌,气质提升,自卑外貌,体态矫正">
+<link rel="canonical" href="https://www.qizhiyouya.cn/">
+<style>
+:root{
+  --brand:#2f5d8c;
+  --brand-dark:#1e3f63;
+  --brand-light:#e8f1fa;
+  --accent:#e07a3f;
+  --accent-soft:#fdf1e7;
+  --ink:#1d2735;
+  --ink-soft:#4a5a6d;
+  --line:#d7e0ea;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,63,99,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(15px,1.05rem,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{font-weight:800;font-size:clamp(1.05rem,2.2vw,1.35rem);color:var(--brand-dark);letter-spacing:.5px;}
+.logo span{color:var(--accent);}
+nav.main{display:flex;gap:.3rem;flex-wrap:wrap;}
+nav.main a{
+  padding:.45rem .8rem;border-radius:999px;color:var(--ink-soft);font-size:.94rem;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+nav.main a.active{background:var(--brand);color:#fff;}
+.menu-btn{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .9rem;font-size:.95rem;cursor:pointer;
+}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#24435f 0%,#2f5d8c 55%,#3f7fb4 100%);
+  color:#fff;padding:clamp(3rem,7vw,5.5rem) 0;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-10%;top:-30%;width:55vw;height:55vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(224,122,63,.35),transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.8rem,4.4vw,2.9rem);line-height:1.35;margin:0 0 1rem;font-weight:800;}
+.hero h1 em{font-style:normal;color:#ffcf9f;}
+.hero p.lead{color:#dbe8f5;font-size:clamp(1rem,1.5vw,1.12rem);margin:0 0 1.6rem;max-width:36em;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.75rem 1.4rem;border-radius:999px;font-weight:600;cursor:pointer;border:0;
+  transition:transform .2s,box-shadow .2s,background .2s;
+  font-size:.98rem;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(224,122,63,.35);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(224,122,63,.42);text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.4);}
+.btn-ghost:hover{background:rgba(255,255,255,.24);text-decoration:none;}
+.hero-figure{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:22px;padding:.7rem;overflow:hidden;
+}
+.hero-figure img{border-radius:16px;aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem;}
+.hero-stats div{font-size:.86rem;color:#c8dbee;}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff;font-weight:800;line-height:1.3;}
+
+/* generic section */
+section{padding:clamp(2.6rem,5vw,4.5rem) 0;}
+.sec-head{max-width:52em;margin-bottom:2rem;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--accent);
+  font-weight:700;margin-bottom:.4rem;
+}
+h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:0 0 .7rem;line-height:1.4;color:var(--brand-dark);}
+h3{font-size:clamp(1.08rem,1.7vw,1.22rem);margin:0 0 .5rem;color:var(--brand-dark);}
+.sec-head p{color:var(--ink-soft);margin:0;}
+
+/* cards grid */
+.grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 14px 34px rgba(31,63,99,.14);border-color:#b9cee3;}
+.card .num{
+  width:2.4rem;height:2.4rem;border-radius:10px;background:var(--brand-light);
+  color:var(--brand-dark);display:grid;place-items:center;font-weight:800;margin-bottom:.8rem;
+}
+.card p{color:var(--ink-soft);margin:0 0 .9rem;font-size:.96rem;}
+.card .tags{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:auto;}
+.tag{font-size:.76rem;background:var(--accent-soft);color:#a4521f;padding:.2rem .6rem;border-radius:999px;}
+
+/* feature image rows */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;aspect-ratio:16/11;object-fit:cover;}
+.split.reverse .txt{order:2;}
+.list-check{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem;}
+.list-check li{padding-left:1.6rem;position:relative;color:var(--ink-soft);font-size:.96rem;}
+.list-check li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem;}
+.search-box{flex:1 1 240px;display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem .5rem .4rem 1rem;}
+.search-box input{border:0;outline:0;flex:1;font-size:.96rem;background:transparent;color:var(--ink);padding:.4rem 0;}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;cursor:pointer;font-size:.88rem;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty{display:none;text-align:center;color:var(--ink-soft);padding:2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* article list */
+.post{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.4rem;box-shadow:var(--shadow);display:grid;gap:.5rem;
+}
+.post .meta{font-size:.8rem;color:#7b8ca0;}
+.post h3{margin:0;}
+.post p{margin:0;color:var(--ink-soft);font-size:.95rem;}
+.post-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.4rem;align-items:center;}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.32rem .85rem;font-size:.82rem;cursor:pointer;transition:.2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light);}
+.act.liked{background:#ffe9dd;border-color:#f0b189;color:#a4521f;font-weight:700;}
+.act.saved{background:#e6f2ea;border-color:#a7d2b6;color:#20643a;font-weight:700;}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:56em;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;cursor:pointer;
+  font-size:1rem;font-weight:600;color:var(--brand-dark);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"＋";color:var(--accent);font-weight:800;transition:transform .2s;}
+.faq-item.open .faq-q::after{content:"－";}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.95rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* quote / testimonial */
+.quotes{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));}
+.quote{background:var(--brand-light);border-radius:var(--radius);padding:1.3rem;border:1px solid #cfe0f0;}
+.quote p{margin:0 0 .8rem;font-size:.95rem;color:var(--ink);}
+.quote footer{font-size:.85rem;color:var(--brand-dark);font-weight:600;}
+
+/* cta band */
+.cta{
+  background:linear-gradient(120deg,#1e3f63,#2f5d8c);
+  color:#fff;border-radius:22px;padding:clamp(2rem,4vw,3rem);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:2rem;align-items:center;
+}
+.cta h2{color:#fff;}
+.cta p{color:#d5e4f3;margin:0 0 1.2rem;}
+.cta .btn-ghost{background:rgba(255,255,255,.16);}
+
+/* footer */
+footer.site{background:#16283a;color:#b7c8d9;padding:2.6rem 0 1.6rem;margin-top:2rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+footer.site a{color:#b7c8d9;font-size:.92rem;}
+footer.site a:hover{color:#fff;}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.92rem;}
+.foot-bottom{border-top:1px solid #2a3f56;margin-top:1.8rem;padding-top:1.1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* back to top & toast */
+#toTop{
+  position:fixed;right:1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#1d2735;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-figure{max-width:560px;}
+  .split{grid-template-columns:1fr;gap:1.4rem;}
+  .split.reverse .txt{order:0;}
+  .cta{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .menu-btn{display:inline-flex;}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem .9rem 1rem;gap:.2rem;
+    box-shadow:var(--shadow);
+  }
+  nav.main.open{display:flex;}
+  nav.main a{padding:.7rem .9rem;}
+  .foot-grid{grid-template-columns:1fr;gap:1.4rem;}
+  .hero-stats{gap:1.1rem;}
+  body{overflow-x:hidden;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a href="#top" class="logo">长得又丑又猥琐怎么办<span>·</span>气质重建指南</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <a href="#info">现状诊断</a>
+      <a href="#plan">改善方案</a>
+      <a href="#items">行动清单</a>
+      <a href="#stories">真实反馈</a>
+      <a href="#faq">常见疑问</a>
+      <a href="#action">立即开始</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>长得又丑又猥琐怎么办？<em>先改气质，再改外形</em></h1>
+      <p class="lead">如果你因为外貌焦虑反复搜索“长得又丑又猥琐怎么办”，这份指南会用可执行的步骤回答你：先拆解“猥琐感”的来源，再通过体态、表情、穿搭、皮肤管理、说话方式，一点点把形象拉回正轨。</p>
+      <div class="hero-actions">
+        <a href="#plan" class="btn btn-primary">查看改善方案</a>
+        <a href="#items" class="btn btn-ghost">领取行动清单</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>6</strong>个维度系统调整</div>
+        <div><strong>28</strong>天可见变化周期</div>
+        <div><strong>1200+</strong>位读者记录</div>
+      </div>
+    </div>
+    <figure class="hero-figure" style="margin:0;">
+      <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=900&q=80" alt="一名年轻男子在镜前调整站姿与衣领，练习改善外貌与气质" loading="lazy" width="900" height="675">
+    </figure>
+  </div>
+</section>
+
+<section id="info">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">DIAGNOSIS</span>
+      <h2>“丑”与“猥琐”其实是两件事</h2>
+      <p>想解决“长得又丑又猥琐怎么办”这个问题，第一步是分清硬件和软件。五官骨相属于硬件，短时间难改；而所谓猥琐感，绝大多数来自软件层——体态塌陷、眼神躲闪、表情僵硬、穿搭松垮、说话含糊。这些恰恰是可以被训练和替换的。</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <div class="num">01</div>
+        <h3>体态塌陷最容易显猥琐</h3>
+        <p>含胸、探颈、耸肩、久坐塌腰，会让人下意识收窄身体轮廓，看起来缩着、躲着。改善外貌的第一件事不是买衣服，而是把脊柱拉直、下巴收回、双脚踩稳。</p>
+        <div class="tags"><span class="tag">体态矫正</span><span class="tag">站姿训练</span></div>
+      </article>
+      <article class="card">
+        <div class="num">02</div>
+        <h3>眼神与表情决定气场</h3>
+        <p>长时间盯屏幕造成的眼神涣散，配上不自然的笑，很容易被解读为“猥琐”。练习眼神有落点、说话时看对方眉心、嘴角微提，这些细节比换发型见效更快。</p>
+        <div class="tags"><span class="tag">表情管理</span><span class="tag">眼神训练</span></div>
+      </article>
+      <article class="card">
+        <div class="num">03</div>
+        <h3>油腻感来自清洁与蓬乱</h3>
+        <p>头发出油、胡茬凌乱、鼻翼发红、衣领泛黄，这些视觉噪音叠加，就会掩盖五官本身。保持干爽整洁，是消除“油腻猥琐”印象的最低成本手段。</p>
+        <div class="tags"><span class="tag">洁面护肤</span><span class="tag">发型管理</span></div>
+      </article>
+      <article class="card">
+        <div class="num">04</div>
+        <h3>穿搭松垮放大卑微感</h3>
+        <p>衣服过宽、颜色脏旧、比例失衡，会让人显得没有精神。合肩线的上衣、干净的中性色、合适的裤长，能迅速把轮廓立起来，降低自卑外貌的自我强化。</p>
+        <div class="tags"><span class="tag">穿搭基础</span><span class="tag">色彩搭配</span></div>
+      </article>
+      <article class="card">
+        <div class="num">05</div>
+        <h3>声音与表达影响整体判断</h3>
+        <p>说话太轻、含糊、抢话或不停道歉，都会被理解为不自信。练习放慢语速、说清句尾、适度停顿，别人对你的气质评价会明显改观。</p>
+        <div class="tags"><span class="tag">声音训练</span><span class="tag">表达自信</span></div>
+      </article>
+      <article class="card">
+        <div class="num">06</div>
+        <h3>心理标签比外形更顽固</h3>
+        <p>反复给自己贴“丑”“猥琐”的标签，会形成自我实现预言。把注意力从评判长相转到具体行为，是从自卑外貌中走出来的关键一步。</p>
+        <div class="tags"><span class="tag">自我认知</span><span class="tag">心理重建</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="plan" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">ROADMAP</span>
+      <h2>四个阶段：把“怎么办”变成“怎么做”</h2>
+      <p>改善外貌与气质不是一次性的整容计划，而是持续的习惯替换。下面四个阶段按顺序推进，每一阶段只抓一到两个关键动作，避免贪多导致放弃。</p>
+    </div>
+
+    <div class="split">
+      <figure style="margin:0;">
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=900&q=80" alt="健身房中男子练习挺胸收腹的体态训练动作" loading="lazy" width="900" height="619">
+      </figure>
+      <div class="txt">
+        <h3>阶段一 · 用七天止住“猥琐感”下滑</h3>
+        <p>先处理最扎眼的视觉噪音：剪一个干净的短发，刮净胡茬，把衣领和袖口洗干净，每天洗两次脸。不要小看这一步，很多人以为自己在纠结长相，其实别人先看到的是油腻和凌乱。</p>
+        <ul class="list-check">
+          <li>每天靠墙站立 5 分钟，后脑、肩胛、臀部贴墙</li>
+          <li>手机抬到与眼睛平齐，减少探颈</li>
+          <li>刷牙后检查鼻翼与下巴清洁度</li>
+          <li>出门前对镜子练习一次自然微笑</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="split reverse" style="margin-top:2.6rem;">
+      <figure style="margin:0;">
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=900&q=80" alt="简洁的中性色基础款上衣与裤装搭配，展现干净清爽的穿搭风格" loading="lazy" width="900" height="619">
+      </figure>
+      <div class="txt">
+        <h3>阶段二 · 第十四天重建轮廓与比例</h3>
+        <p>这一阶段处理穿搭和发型。选择肩线合适的衣服，把裤长改到脚踝上方一点，颜色控制在三种以内。发型上避免过长刘海遮挡眼神，露出额头和眉眼会更精神。改善外貌的关键是让别人第一眼看到“整齐”，而不是“用力过猛”。</p>
+        <ul class="list-check">
+          <li>准备两套干净的基础色日常穿搭</li>
+          <li>鞋面保持无泥点，鞋带系紧</li>
+          <li>发型每四到五周修剪一次</li>
+          <li>用修眉刀清理杂毛，保持眉毛利落</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="split" style="margin-top:2.6rem;">
+      <figure style="margin:0;">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=900&q=80" alt="男子面对镜头保持自然放松的表情，练习眼神交流与自信神态" loading="lazy" width="900" height="619">
+      </figure>
+      <div class="txt">
+        <h3>阶段三 · 第二十一天训练表达与眼神</h3>
+        <p>“猥琐”很大一部分是社交信号误读：眼神飘忽、说话含糊、身体后缩。每天录一段一分钟的自我介绍，回放时只关注三件事——有没有看镜头、语速是否过快、句尾是否被吞掉。持续三周，气质提升会体现在别人对你的反馈里。</p>
+        <ul class="list-check">
+          <li>对话时把目光落在对方眉心区域</li>
+          <li>说话前先呼吸一次，再开口</li>
+          <li>删掉“啊、那个、随便吧”等填充词</li>
+          <li>每周主动发起一次简短寒暄</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="split reverse" style="margin-top:2.6rem;">
+      <figure style="margin:0;">
+        <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=900&q=80" alt="晨跑时男子保持挺拔跑姿，通过运动改善体态与精神面貌" loading="lazy" width="900" height="619">
+      </figure>
+      <div class="txt">
+        <h3>阶段四 · 第二十八天进入长期维持</h3>
+        <p>外形改善的最终落点是生活方式：规律睡眠、每周三次运动、控制体重、减少熬夜带来的浮肿和暗沉。体态矫正和基础力量训练会让肩背打开，脸型线条更清晰。此时再回头看“长得又丑又猥琐怎么办”这个问题，你会发现问题已经从长相转移到了习惯。</p>
+        <ul class="list-check">
+          <li>每周力量训练两次，拉伸三次</li>
+          <li>固定作息，减少睡前刷手机</li>
+          <li>记录每周形象变化，用照片对照</li>
+          <li>定期清理衣柜，保留合身干净的衣物</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="items">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">CHECKLIST</span>
+      <h2>可搜索、可筛选的行动清单</h2>
+      <p>下面的条目覆盖体态、护肤、穿搭、表达与心理五个方向。输入关键词筛选，点击“有用”或“收藏”记录进度，帮助你判断哪些改善外貌的动作最适合自己。</p>
+    </div>
+
+    <div class="filter-bar">
+      <div class="search-box">
+        <span aria-hidden="true">🔍</span>
+        <input type="search" id="searchInput" placeholder="搜索：体态、发型、眼神、穿搭…" aria-label="搜索行动清单">
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="标签筛选">
+        <button class="chip on" data-tag="all">全部</button>
+        <button class="chip" data-tag="体态">体态</button>
+        <button class="chip" data-tag="护肤">护肤</button>
+        <button class="chip" data-tag="穿搭">穿搭</button>
+        <button class="chip" data-tag="表达">表达</button>
+        <button class="chip" data-tag="心理">心理</button>
+      </div>
+    </div>
+
+    <div class="grid" id="postList">
+      <article class="post" data-tag="体态" data-keywords="体态 站姿 探颈 含胸 肩背">
+        <div class="meta">体态训练 · 每天 8 分钟</div>
+        <h3>靠墙站立法重建基础站姿</h3>
+        <p>后脑、肩胛、臀部、脚跟四点贴墙，收下巴不仰头，保持自然呼吸。坚持一周，含胸探颈明显缓解，站姿挺拔后“猥琐感”立即减轻。</p>
+        <div class="post-actions">
+          <button class="act like" data-base="128">👍 有用 128</button>
+          <button class="act save">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="post" data-tag="护肤" data-keywords="护肤 洁面 控油 胡茬 清洁">
+        <div class="meta">皮肤管理 · 每天 5 分钟</div>
+        <h3>控油洁面与胡茬管理</h3>
+        <p>早晚各一次温和洁面，重点清洗鼻翼与额头；胡茬隔天清理，别让下巴出现青黑阴影。干净是改善外貌性价比最高的一步。</p>
+        <div class="post-actions">
+          <button class="act like" data-base="96">👍 有用 96</button>
+          <button class="act save">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="post" data-tag="穿搭" data-keywords="穿搭 肩线 基础色 比例 合身">
+        <div class="meta">穿搭基础 · 一次整理 30 分钟</div>
+        <h3>三步挑到合肩线的上衣</h3>
+        <p>看肩缝是否落在肩骨外侧，抬起手臂不紧绷，衣长盖过腰带一点。合身的上衣比昂贵的品牌更能改变整体气质。</p>
+        <div class="post-actions">
+          <button class="act like" data-base="143">👍 有用 143</button>
+          <button class="act save">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="post" data-tag="表达" data-keywords="表达 眼神 语速 自我介绍 声音">
+        <div class="meta">表达训练 · 每天 3 分钟</div>
+        <h3>录一段自我介绍纠正眼神飘忽</h3>
+        <p>面对镜头说一分钟自我介绍，回放时只检查眼神落点与句尾是否清楚。把目光固定在镜头上，能直接缓解对话中的躲闪习惯。</p>
+        <div class="post-actions">
+          <button class="act like" data-base="87">👍 有用 87</button>
+          <button class="act save">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="post" data-tag="心理" data-keywords="心理 自卑 标签 自我认知 自信">
+        <div class="meta">心理重建 · 每周一次 10 分钟</div>
+        <h3>把“我丑”改写成具体待办</h3>
+        <p>每次冒出否定念头时，把它翻译成可执行动作，例如“今天去理发”“今晚做十分钟拉伸”。注意力落在行动上，自卑外貌的标签会逐渐松动。</p>
+        <div class="post-actions">
+          <button class="act like" data-base="112">👍 有用 112</button>
+          <button class="act save">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="post" data-tag="体态" data-keywords="体态 力量 肩背 拉伸 健身">
+        <div class="meta">力量训练 · 每周两次</div>
+        <h3>打开肩背的基础力量组合</h3>
+        <p>俯身划船、面拉、侧平举各三组，配合胸椎伸展。肩背打开后胸廓舒展，脸型和脖颈线条都会显得更利落。</p>
+        <div class="post-actions">
+          <button class="act like" data-base="134">👍 有用 134</button>
+          <button class="act save">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="post" data-tag="穿搭" data-keywords="发型 刘海 额头 清爽 理发">
+        <div class="meta">发型管理 · 每四到五周一次</div>
+        <h3>露出额头与眉眼的发型选择</h3>
+        <p>厚重刘海遮住眼睛，会放大沉闷和躲藏感。两侧推短、顶部保留适度蓬松，让眉眼清晰可见，整体精神度立刻提升。</p>
+        <div class="post-actions">
+          <button class="act like" data-base="76">👍 有用 76</button>
+          <button class="act save">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="post" data-tag="表达" data-keywords="表情 微笑 放松 社交 自信">
+        <div class="meta">表情管理 · 每天 1 分钟</div>
+        <h3>自然微笑的肌肉记忆练习</h3>
+        <p>对镜用眼角微提的方式笑，而不是只扯嘴角。放松下颌、轻抬嘴角，避免僵硬假笑，让社交场合中的神态更自然可信。</p>
+        <div class="post-actions">
+          <button class="act like" data-base="69">👍 有用 69</button>
+          <button class="act save">☆ 收藏</button>
+        </div>
+      </article>
+    </div>
+
+    <p class="empty" id="emptyTip">没有找到匹配的条目，试试更短的关键词，或切换到“全部”。</p>
+  </div>
+</section>
+
+<section id="stories" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">STORIES</span>
+      <h2>读者反馈：改变发生在细节里</h2>
+      <p>下面几位读者都曾被“长得又丑又猥琐怎么办”困扰，他们的共同点是先把注意力放在能做到的小事上，而不是反复和长相较劲。</p>
+    </div>
+    <div class="quotes">
+      <blockquote class="quote">
+        <p>“我原来以为是脸的问题，后来发现是自己总驼着背、低头看手机。剪了头发、练了两周站姿，同事说我像换了个人。”</p>
+        <footer>阿凯 · 26 岁 · 产品助理</footer>
+      </blockquote>
+      <blockquote class="quote">
+        <p>“录自我介绍视频最难的就是看回放，但真的有用。我发现语速快到吞字，放慢之后别人说我说话沉稳了很多。”</p>
+        <footer>小陈 · 23 岁 · 应届生</footer>
+      </blockquote>
+      <blockquote class="quote">
+        <p>“最有效的居然是刮胡子和洗衣服。以前觉得这些和长相没关系，现在明白干净就是气质的一部分。”</p>
+        <footer>老周 · 31 岁 · 销售</footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>关于外貌与气质的常见疑问</h2>
+      <p>以下问题来自读者留言，覆盖体态、外貌焦虑、改变周期和社交状态等高频困惑。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">长相一般，改善外貌真的有意义吗？</button>
+        <div class="faq-a">有意义，而且收益比想象中大。人对一个人的第一判断，很大程度来自整洁度、体态和表情，这些都属于可调整范围。把基础项做扎实，别人对你的注意力会从“挑剔五官”转向“整体状态”。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">气质提升需要多久能看到变化？</button>
+        <div class="faq-a">通常一周内能通过清洁、发型和站姿看到初步变化；两到三周，身边人开始注意到你的表达和神态不同；持续一个月的体态矫正与运动，会更明显地改善肩颈线条和精神面貌。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">自卑外貌的情绪怎么缓解？</button>
+        <div class="faq-a">把“我很丑”换成“我今天可以完成哪一件具体的事”，比如整理衣柜或练十分钟拉伸。用行动替代自我评判，是与自卑外貌相处更有效的方式。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">总是眼神躲闪，社交时很紧张怎么办？</button>
+        <div class="faq-a">先从短时注视开始：对话时把目光放在对方眉心，三秒后自然移开。每次社交前做两次深呼吸，把注意力放在对方说的话上，紧张和躲闪会逐步减少。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">有没有必要花钱做外形改造？</button>
+        <div class="faq-a">先完成不花钱的部分：体态、睡眠、清洁、表达。基础项到位后，再考虑理发、护肤或衣物投入。顺序颠倒容易花了大钱，效果却被驼背和眼神飘忽抵消。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="action">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2>从今天开始，做一件让形象向上走的小事</h2>
+        <p>不必一次性改完所有问题。先选一个动作：靠墙站五分钟、清理胡茬、录一段自我介绍，任选其一。坚持三天，再回头看“长得又丑又猥琐怎么办”这个念头，它的分量会轻很多。</p>
+        <div class="hero-actions">
+          <a href="#items" class="btn btn-primary">回到行动清单</a>
+          <button class="btn btn-ghost" id="shareBtn">分享给同样困扰的朋友</button>
+        </div>
+      </div>
+      <figure style="margin:0;">
+        <img src="https://images.unsplash.com/photo-1531891437562-4301cf35b7e4?auto=format&fit=crop&w=600&q=80" alt="年轻人在镜子前整理仪容，象征改善外貌与重建自信的开始" loading="lazy" width="600" height="400" style="border-radius:16px;">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>长得又丑又猥琐怎么办 · 气质重建指南</h4>
+        <p style="font-size:.9rem;margin:.4rem 0 0;">专注体态矫正、外貌管理与自我认知训练的内容站点，用可执行的方法回应“长得又丑又猥琐怎么办”的真实困惑。内容仅供自我提升参考。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#info">现状诊断</a></li>
+          <li><a href="#plan">改善方案</a></li>
+          <li><a href="#items">行动清单</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关主题</h4>
+        <ul>
+          <li><a href="#plan">体态矫正训练</a></li>
+          <li><a href="#plan">自卑外貌调整</a></li>
+          <li><a href="#plan">气质提升方法</a></li>
+          <li><a href="#action">社交自信建立</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 长得又丑又猥琐怎么办 · 气质重建指南</span>
+      <span>本页内容为经验整理，不构成医疗或心理诊断建议</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '收起' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '菜单';
+    }
+  });
+
+  // 导航高亮
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        navLinks.forEach(function(a){
+          a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+        });
+      }
+    });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(function(s){ io.observe(s); });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // 筛选
+  var chips = document.getElementById('chips');
+  var currentTag = 'all';
+  var searchInput = document.getElementById('searchInput');
+  var posts = Array.prototype.slice.call(document.querySelectorAll('#postList .post'));
+  var emptyTip = document.getElementById('emptyTip');
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    posts.forEach(function(p){
+      var tag = p.getAttribute('data-tag');
+      var text = (p.getAttribute('data-keywords') + ' ' + p.textContent).toLowerCase();
+      var okTag = (currentTag === 'all' || tag === currentTag);
+      var okKw = (!kw || text.indexOf(kw) !== -1);
+      var show = okTag && okKw;
+      p.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    chips.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('on'); });
+    btn.classList.add('on');
+    currentTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞 / 收藏
+  document.getElementById('postList').addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var base = parseInt(btn.getAttribute('data-base'), 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.textContent = '👍 有用 ' + base;
+      } else {
+        btn.classList.add('liked');
+        btn.textContent = '👍 有用 ' + (base + 1);
+        showToast('已记录为有用，感谢反馈');
+      }
+    }
+    if(btn.classList.contains('save')){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏清单');
+      }
+    }
+  });
+
+  // FAQ 折叠
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var isOpen = item.classList.contains('open');
+    item.classList.toggle('open', !isOpen);
+    q.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+  });
+
+  // 分享
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(location.href).then(function(){
+        showToast('链接已复制，可以分享给朋友了');
+      }).catch(function(){
+        showToast('请手动复制地址栏链接分享');
+      });
+    } else {
+      showToast('请手动复制地址栏链接分享');
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.qizhiyouya.cn/#website",
+      "url":"https://www.qizhiyouya.cn/",
+      "name":"长得又丑又猥琐怎么办 · 气质重建指南",
+      "description":"围绕长得又丑又猥琐怎么办，提供体态、护肤、穿搭、表达与心理五个方向的改善方案。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.qizhiyouya.cn/#org",
+      "name":"气质重建指南",
+      "url":"https://www.qizhiyouya.cn/",
+      "description":"专注改善外貌、气质提升与自我认知训练的实用内容站点。"
+    },
+    {
+      "@type":"Article",
+      "headline":"长得又丑又猥琐怎么办：四阶段气质与外形改善方案",
+      "description":"从体态矫正、清洁管理、穿搭比例到表达训练，系统回答长得又丑又猥琐怎么办。",
+      "datePublished":"2026-12-03",
+      "dateModified":"2026-12-03",
+      "author":{"@type":"Organization","name":"气质重建指南"},
+      "publisher":{"@id":"https://www.qizhiyouya.cn/#org"}
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"长相一般，改善外貌真的有意义吗？","acceptedAnswer":{"@type":"Answer","text":"有意义。整洁度、体态和表情都可调整，把基础项做扎实能显著改变他人对你的整体判断。"}},
+        {"@type":"Question","name":"气质提升需要多久能看到变化？","acceptedAnswer":{"@type":"Answer","text":"一周内通过清洁、发型和站姿可见初步变化，两到三周身边人会注意到神态不同，持续一个月体态与精神面貌改善更明显。"}},
+        {"@type":"Question","name":"自卑外貌的情绪怎么缓解？","acceptedAnswer":{"@type":"Answer","text":"把自我评判换成具体行动，例如整理衣柜、练习拉伸或录一段自我介绍，用行动替代反复否定自己。"}}
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
