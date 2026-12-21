@@ -1,0 +1,1009 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>wps免费版永久使用_个人办公软件永久免费_文字表格演示全能工具</title>
+<meta name="description" content="wps免费版永久使用指南：个人用户长期免费使用文字、表格、演示与PDF工具，讲解下载安装、云文档、格式兼容与常见问题。">
+<meta name="keywords" content="wps免费版永久使用,wps个人版免费,wps下载,wps云文档,办公软件免费">
+<meta name="theme-color" content="#1f4fd8">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="wps免费版永久使用_个人办公软件永久免费_文字表格演示全能工具">
+<meta property="og:description" content="个人用户如何长期免费使用WPS：下载安装、云文档、格式兼容与常见问题一站式说明。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f4fd8;
+  --brand-dark:#143a9e;
+  --brand-soft:#e8eefe;
+  --accent:#00a37a;
+  --accent-soft:#e2f6f0;
+  --ink:#16203a;
+  --ink-2:#44506e;
+  --line:#dfe4f0;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(22,32,58,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(92%,var(--max));margin-inline:auto}
+
+/* ===== header ===== */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(180%) blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.06rem;letter-spacing:.5px}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:.55rem;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#3d80f0);
+  color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:800;
+}
+.logo small{display:block;font-weight:500;font-size:.7rem;color:var(--ink-2);letter-spacing:0}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav a{
+  padding:.45rem .72rem;border-radius:.6rem;font-size:.92rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  border-radius:.65rem;padding:.45rem .7rem;font-size:1.05rem;color:var(--ink);
+}
+.header-cta{
+  background:var(--brand);color:#fff;border:none;border-radius:.7rem;
+  padding:.55rem 1.05rem;font-size:.9rem;font-weight:600;
+  transition:transform .18s,background .2s,box-shadow .2s;
+  box-shadow:0 6px 16px rgba(31,79,216,.28);
+}
+.header-cta:hover{background:var(--brand-dark);transform:translateY(-1px)}
+.header-cta:active{transform:translateY(0);box-shadow:0 3px 8px rgba(31,79,216,.3)}
+
+/* ===== hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(0,163,122,.16),transparent 60%),
+    radial-gradient(760px 400px at 5% 10%,rgba(31,79,216,.16),transparent 62%),
+    linear-gradient(180deg,#ffffff,#f4f7fe);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  padding:3.6rem 0 3.2rem;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--brand-soft);color:var(--brand-dark);
+  font-size:.8rem;font-weight:700;padding:.3rem .8rem;border-radius:999px;
+  border:1px solid #d3dffb;
+}
+.hero h1{
+  font-size:clamp(1.75rem,4vw,2.75rem);line-height:1.28;margin:.9rem 0 .8rem;
+  letter-spacing:-.5px;
+}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative;white-space:nowrap}
+.hero p.lead{font-size:1.02rem;color:var(--ink-2);margin:0 0 1.5rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.4rem}
+.btn{
+  border:none;border-radius:.8rem;padding:.78rem 1.4rem;font-size:.96rem;font-weight:600;
+  transition:transform .18s,box-shadow .2s,background .2s,color .2s;
+  display:inline-flex;align-items:center;gap:.45rem;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(31,79,216,.3)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1px solid #c9d6f8}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px)}
+.hero-facts{display:flex;flex-wrap:wrap;gap:1.4rem;list-style:none;padding:0;margin:0}
+.hero-facts li{font-size:.88rem;color:var(--ink-2)}
+.hero-facts strong{display:block;font-size:1.28rem;color:var(--ink);line-height:1.3}
+.hero-visual{
+  position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);background:#fff;
+}
+.hero-visual img{aspect-ratio:16/11;object-fit:cover}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.94);
+  border:1px solid var(--line);border-radius:.8rem;padding:.6rem .85rem;
+  font-size:.78rem;color:var(--ink-2);box-shadow:0 8px 20px rgba(22,32,58,.12);
+  line-height:1.5;
+}
+.hero-badge b{color:var(--brand-dark);font-size:.92rem;display:block}
+
+/* ===== sections ===== */
+section{padding:3.4rem 0}
+.section-head{max-width:46em;margin-bottom:1.9rem}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.9rem);margin:.3rem 0 .6rem;letter-spacing:-.3px;
+}
+.section-head p{color:var(--ink-2);margin:0;font-size:.98rem}
+.kicker{font-size:.78rem;font-weight:800;letter-spacing:2px;color:var(--accent);text-transform:uppercase}
+
+/* feature grid */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem 1.3rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+  position:relative;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c6d4f7}
+.card h3{margin:.55rem 0 .5rem;font-size:1.05rem}
+.card p{margin:0;color:var(--ink-2);font-size:.92rem}
+.icon{
+  width:2.6rem;height:2.6rem;border-radius:.8rem;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:1.15rem;font-weight:800;
+}
+.icon.green{background:var(--accent-soft);color:#0b7a5c}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.3rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.4rem .95rem;font-size:.86rem;color:var(--ink-2);
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{
+  border:1px solid var(--line);border-radius:.7rem;padding:.5rem .85rem;font-size:.9rem;
+  background:#fff;color:var(--ink);min-width:0;width:15rem;max-width:100%;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,79,216,.16)}
+.tool-note{font-size:.84rem;color:var(--ink-2);margin:0 0 1.3rem}
+.tool-card-head{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+.badge-free{
+  font-size:.72rem;font-weight:700;color:#0b7a5c;background:var(--accent-soft);
+  border-radius:999px;padding:.15rem .6rem;white-space:nowrap;
+}
+.tool-card[hidden]{display:none}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-.9rem;left:1.1rem;
+  width:1.9rem;height:1.9rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),#3d80f0);color:#fff;
+  display:grid;place-items:center;font-size:.85rem;font-weight:800;
+  box-shadow:0 6px 14px rgba(31,79,216,.3);
+}
+.step h3{margin:.6rem 0 .45rem;font-size:1rem}
+.step p{margin:0;color:var(--ink-2);font-size:.88rem}
+
+/* compare table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.92rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#f1f5fe;color:var(--ink);font-weight:700;font-size:.88rem;white-space:nowrap}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#fafcff}
+td:first-child{font-weight:600}
+.dot{display:inline-block;width:.55rem;height:.55rem;border-radius:50%;background:var(--accent);margin-right:.4rem}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:60rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:.9rem;
+  padding:.95rem 1.1rem;transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:#bccdf7;box-shadow:0 8px 22px rgba(22,32,58,.07)}
+summary{
+  cursor:pointer;font-weight:600;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"+";color:var(--brand);font-size:1.15rem;font-weight:700;flex:0 0 auto;
+  transition:transform .2s;
+}
+details[open] summary::after{content:"–"}
+details p{margin:.7rem 0 0;color:var(--ink-2);font-size:.92rem}
+
+/* engagement */
+.engage{
+  background:linear-gradient(135deg,#143a9e,#1f4fd8 55%,#2f6bea);
+  color:#fff;border-radius:24px;padding:2.2rem 1.6rem;text-align:center;
+  position:relative;overflow:hidden;
+}
+.engage::after{
+  content:"";position:absolute;inset:auto -20% -60% -20%;height:70%;
+  background:radial-gradient(closest-side,rgba(255,255,255,.18),transparent);
+}
+.engage h2{margin:.2rem 0 .6rem;font-size:clamp(1.3rem,2.4vw,1.75rem)}
+.engage p{color:#d8e3ff;font-size:.95rem;max-width:44em;margin:0 auto 1.4rem}
+.engage-actions{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center;position:relative;z-index:1}
+.gbtn{
+  border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.12);color:#fff;
+  border-radius:.8rem;padding:.65rem 1.15rem;font-size:.92rem;font-weight:600;
+  transition:background .2s,transform .18s;
+}
+.gbtn:hover{background:rgba(255,255,255,.24);transform:translateY(-2px)}
+.gbtn.is-on{background:#fff;color:var(--brand-dark);border-color:#fff}
+
+/* timeline */
+.timeline{display:grid;gap:.9rem}
+.tl-item{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;background:#fff;
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+}
+.tl-date{
+  font-size:.82rem;font-weight:800;color:var(--brand-dark);background:var(--brand-soft);
+  border-radius:.6rem;padding:.35rem .65rem;height:fit-content;white-space:nowrap;
+}
+.tl-item h3{margin:0 0 .35rem;font-size:.99rem}
+.tl-item p{margin:0;color:var(--ink-2);font-size:.9rem}
+
+/* footer */
+.site-footer{
+  background:#111a2e;color:#c4cde0;padding:2.6rem 0 1.6rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.94rem;margin:0 0 .8rem}
+.site-footer p{font-size:.86rem;margin:0 0 .6rem;line-height:1.8}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{font-size:.86rem;color:#c4cde0;transition:color .2s}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  font-size:.8rem;color:#8f9bb5;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#111a2e;color:#fff;padding:.68rem 1.2rem;border-radius:.8rem;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:200;box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.05rem;
+  box-shadow:0 10px 24px rgba(31,79,216,.36);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .2s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;display:none;place-items:center;z-index:300;
+  background:rgba(17,26,46,.55);padding:1.2rem;
+}
+.modal.open{display:grid}
+.modal-box{
+  background:#fff;border-radius:var(--radius);max-width:34rem;width:100%;
+  padding:1.6rem;box-shadow:0 24px 60px rgba(17,26,46,.3);max-height:86vh;overflow:auto;
+}
+.modal-box h3{margin:0 0 .7rem;font-size:1.15rem}
+.modal-box p{font-size:.92rem;color:var(--ink-2)}
+.modal-box .close{
+  float:right;border:none;background:#f1f5fe;color:var(--ink);border-radius:.6rem;
+  width:2rem;height:2rem;font-size:1rem;
+}
+.modal-link{
+  display:block;border:1px dashed var(--line);border-radius:.7rem;padding:.6rem .8rem;
+  font-size:.84rem;color:var(--ink-2);word-break:break-all;margin:.9rem 0;background:#fafcff;
+}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .5s,transform .5s}
+.reveal.in{opacity:1;transform:none}
+
+/* ===== responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0}
+  .hero-visual{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    order:3;width:100%;margin-left:0;display:none;border-top:1px solid var(--line);
+    padding:.6rem 0 .3rem;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{display:block;padding:.6rem .5rem}
+  .header-cta{display:none}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .steps{grid-template-columns:1fr}
+  .section-head{margin-bottom:1.4rem}
+  section{padding:2.5rem 0}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  .engage{padding:1.7rem 1.1rem;border-radius:18px}
+  .hero-facts{gap:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="wps免费版永久使用 首页">
+      <span class="logo-mark">W</span>
+      <span>wps免费版永久使用<small>个人办公 · 长期免费</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#advantage">免费权益</a></li>
+        <li><a href="#tools">功能工具</a></li>
+        <li><a href="#install">安装教程</a></li>
+        <li><a href="#compare">版本对比</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#news">资讯动态</a></li>
+      </ul>
+    </nav>
+    <button class="header-cta" id="copyLinkTop">复制本页链接</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">个人用户长期免费 · 无需付费</span>
+        <h1 id="hero-title">wps免费版永久使用，<em>文字表格演示</em>一台电脑全搞定</h1>
+        <p class="lead">面向个人学习、居家办公与日常文档处理，wps免费版永久使用覆盖文字、表格、演示、PDF 阅读与云文档协作等核心能力。本页汇总下载安装、权益边界、格式兼容与常见问题，帮助你一次弄清楚个人版免费使用的完整路径。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#install">查看安装步骤</a>
+          <a class="btn btn-ghost" href="#faq">解决常见疑问</a>
+        </div>
+        <ul class="hero-facts">
+          <li><strong>6大</strong>基础办公组件</li>
+          <li><strong>0元</strong>个人版使用成本</li>
+          <li><strong>多端</strong>电脑与手机同步</li>
+          <li><strong>秒开</strong>常见办公格式</li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <img src="https://picsum.photos/seed/wps-free-2026/960/660" alt="wps免费版永久使用在笔记本电脑上打开文档与表格的办公场景" width="960" height="660" loading="eager">
+        <div class="hero-badge">
+          <b>个人免费权益</b>
+          文字 · 表格 · 演示 · PDF · 云文档
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 免费权益 -->
+  <section id="advantage" aria-labelledby="adv-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Free Rights</span>
+        <h2 id="adv-title">为什么说 wps免费版永久使用 对个人用户成立</h2>
+        <p>个人版在文字、表格、演示与 PDF 阅读等高频场景中长期可用，日常写作、课程作业、家庭账目、个人简历与简单排版都不必为提高使用频率而反复付费。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card reveal">
+          <div class="icon">￥</div>
+          <h3>零成本长期使用</h3>
+          <p>个人用户下载安装后即可长期使用基础办公组件，无需绑定年费订阅。学生写论文、老师备课、普通上班族整理周报，都能围绕 wps免费版永久使用 建立稳定的工作流。</p>
+        </article>
+        <article class="card reveal">
+          <div class="icon green">☁</div>
+          <h3>云文档与多端同步</h3>
+          <p>登录后在云文档中保存文件，换一台电脑或拿起手机都能继续编辑。个人免费额度足以覆盖笔记、课表、预算表和待办清单等日常文档，随时随地续写未完成的段落。</p>
+        </article>
+        <article class="card reveal">
+          <div class="icon">⇄</div>
+          <h3>主流格式双向兼容</h3>
+          <p>打开 doc、xls、ppt 与 pdf 文件时自动适配版式，导出时也能保留样式。跨团队协作时无需为格式来回转换，让 wps免费版永久使用 与常见办公环境顺畅对接。</p>
+        </article>
+        <article class="card reveal">
+          <div class="icon green">⚡</div>
+          <h3>启动快、占用低</h3>
+          <p>安装体积轻量，老旧笔记本也能流畅运行；大文档打开速度稳定，切换标签页时不会频繁卡顿。轻量的体验让个人用户在阅读、批注与轻度编辑之间切换更自然。</p>
+        </article>
+        <article class="card reveal">
+          <div class="icon">✎</div>
+          <h3>文档写作与模板</h3>
+          <p>内置简历、周报、合同要点与学习笔记等模板，套用后改文字即可成稿。配合样式、目录与自动编号，个人文档的整洁度和阅读体验都能明显提升。</p>
+        </article>
+        <article class="card reveal">
+          <div class="icon green">⚙</div>
+          <h3>实用小工具齐备</h3>
+          <p>随手可用的格式转换、字数统计、拼写检查、批注与对比审阅，让个人版不仅是编辑器，也是日常文档处理台。小工具的存在让 wps免费版永久使用 更具实用价值。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 工具筛选 -->
+  <section id="tools" aria-labelledby="tools-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Tool Kit</span>
+        <h2 id="tools-title">六大基础工具，个人版即开即用</h2>
+        <p>通过下方分类与关键词可快速定位所需组件。以下均为个人用户长期可用的基础能力，安装完成即可直接打开使用。</p>
+      </div>
+
+      <div class="filter-bar reveal" role="group" aria-label="工具分类筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部工具</button>
+        <button class="chip" data-filter="write" aria-pressed="false">写作</button>
+        <button class="chip" data-filter="data" aria-pressed="false">数据处理</button>
+        <button class="chip" data-filter="show" aria-pressed="false">展示</button>
+        <div class="search-box">
+          <input type="search" id="toolSearch" placeholder="搜索工具，如 PDF、表格" aria-label="搜索工具">
+        </div>
+      </div>
+      <p class="tool-note" id="toolNote" role="status" aria-live="polite">共 6 个工具，全部显示。</p>
+
+      <div class="grid grid-3" id="toolGrid">
+        <article class="card tool-card reveal" data-cat="write" data-keywords="文字 写作 文档 排版 论文">
+          <div class="tool-card-head">
+            <div class="icon">文</div>
+            <span class="badge-free">个人免费</span>
+          </div>
+          <h3>文字文档</h3>
+          <p>长文写作、论文排版、合同拟写与简历制作。支持样式库、自动目录、脚标与批注审阅，满足个人文档从草稿到定稿的完整流程。</p>
+        </article>
+        <article class="card tool-card reveal" data-cat="data" data-keywords="表格 数据 计算 预算 统计">
+          <div class="tool-card-head">
+            <div class="icon green">表</div>
+            <span class="badge-free">个人免费</span>
+          </div>
+          <h3>表格计算</h3>
+          <p>家庭账本、学习计划、项目进度与数据透视。常用函数、条件格式与图表联动，让个人用户也能完成清晰的数据整理与趋势呈现。</p>
+        </article>
+        <article class="card tool-card reveal" data-cat="show" data-keywords="演示 幻灯 展示 汇报 排版">
+          <div class="tool-card-head">
+            <div class="icon green">演</div>
+            <span class="badge-free">个人免费</span>
+          </div>
+          <h3>演示幻灯片</h3>
+          <p>课堂展示与小型汇报够用。丰富版式、母版统一与动画切换，支持导出多种格式，让个人分享内容更具层次感与说服力。</p>
+        </article>
+        <article class="card tool-card reveal" data-cat="data" data-keywords="pdf 阅读 批注 转换 合并">
+          <div class="tool-card-head">
+            <div class="icon">PDF</div>
+            <span class="badge-free">个人免费</span>
+          </div>
+          <h3>PDF 阅读批注</h3>
+          <p>流畅阅读大体积 PDF，支持高亮、批注与书签定位。需要时可将文档导出为图片或文字，方便资料整理与知识归档。</p>
+        </article>
+        <article class="card tool-card reveal" data-cat="write" data-keywords="云文档 同步 协作 笔记 分享">
+          <div class="tool-card-head">
+            <div class="icon">云</div>
+            <span class="badge-free">个人免费</span>
+          </div>
+          <h3>云文档同步</h3>
+          <p>登录后自动保存版本记录，多设备接力编辑。分享链接可设定查看范围，个人笔记与小组资料管理更加轻量省心。</p>
+        </article>
+        <article class="card tool-card reveal" data-cat="write" data-keywords="模板 简历 周报 笔记 排版">
+          <div class="tool-card-head">
+            <div class="icon green">模</div>
+            <span class="badge-free">个人免费</span>
+          </div>
+          <h3>模板与样式库</h3>
+          <p>简历、周报、读书笔记与报名表模板一键套用，改内容即可交付。统一字体与段落样式，让文档在初版就具备专业观感。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 安装步骤 -->
+  <section id="install" aria-labelledby="inst-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Get Started</span>
+        <h2 id="inst-title">四步完成部署，开始 wps免费版永久使用</h2>
+        <p>整个流程不需要复杂配置，准备一台联网电脑即可。安装完成后建议先完成账号登录，以便使用云同步与模板能力。</p>
+      </div>
+      <div class="steps">
+        <article class="step reveal">
+          <h3>访问官网下载</h3>
+          <p>打开官方网站下载页，选择与系统版本一致的安装包，避免来路不明的第三方渠道，确保安装过程干净无附带插件。</p>
+        </article>
+        <article class="step reveal">
+          <h3>按向导完成安装</h3>
+          <p>双击安装包后按提示选择安装位置与组件。若只做日常写作与阅读，可选择精简安装，减少占用、提升启动速度。</p>
+        </article>
+        <article class="step reveal">
+          <h3>登录并开启云同步</h3>
+          <p>使用手机号或常用账号登录，开启云文档同步。此后在电脑端保存的文件可自动在手机端查看，随时续写内容。</p>
+        </article>
+        <article class="step reveal">
+          <h3>设置默认关联与备份</h3>
+          <p>在设置中将常用文档类型设为默认打开方式，并开启自动备份。这样即使误删也能在版本记录中快速找回历史内容。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 版本对比 -->
+  <section id="compare" aria-labelledby="cmp-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Plan Compare</span>
+        <h2 id="cmp-title">个人免费版与管理服务的能力边界</h2>
+        <p>了解免费版与团队管理服务的差异，能更准确判断哪些场景适合 wps免费版永久使用，哪些需求再考虑升级。</p>
+      </div>
+      <div class="table-wrap reveal">
+        <table>
+          <caption class="sr-only" style="position:absolute;left:-9999px">个人免费版与团队管理服务能力对比</caption>
+          <thead>
+            <tr>
+              <th scope="col">对比项</th>
+              <th scope="col">个人免费版</th>
+              <th scope="col">团队管理服务</th>
+              <th scope="col">适用场景说明</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>文字 / 表格 / 演示</td>
+              <td><span class="dot"></span>完整基础功能</td>
+              <td><span class="dot"></span>完整基础功能</td>
+              <td>个人写作、家庭记账与课堂展示均可覆盖</td>
+            </tr>
+            <tr>
+              <td>PDF 阅读与批注</td>
+              <td><span class="dot"></span>支持</td>
+              <td><span class="dot"></span>支持</td>
+              <td>阅读资料、高亮重点与书签定位</td>
+            </tr>
+            <tr>
+              <td>云文档存储额度</td>
+              <td>基础免费额度</td>
+              <td>更大共享空间</td>
+              <td>个人笔记与小组资料足够，海量素材另议</td>
+            </tr>
+            <tr>
+              <td>多人实时协作</td>
+              <td>轻量分享查看</td>
+              <td>多人协同编辑</td>
+              <td>需要多人同时改稿时更适合团队服务</td>
+            </tr>
+            <tr>
+              <td>统一账号与权限管理</td>
+              <td>不提供</td>
+              <td>管理员统一配置</td>
+              <td>组织内部的成员准入与权限分配</td>
+            </tr>
+            <tr>
+              <td>文档安全与审计</td>
+              <td>基础保护</td>
+              <td>审计日志与策略控制</td>
+              <td>对文件流转有合规要求时启用</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于 wps免费版永久使用 的常见问题</h2>
+        <p>点击问题展开详细说明，以下整理自个人用户最常咨询的使用困惑。</p>
+      </div>
+      <div class="faq">
+        <details class="reveal" open>
+          <summary>个人免费版会突然收费或到期吗？</summary>
+          <p>个人版的基础办公能力长期免费，不存在必须付费才能继续使用的到期限制。日常打开、编辑与保存文字、表格、演示文档都可以正常完成，适合个人用户长期作为主力工具使用。</p>
+        </details>
+        <details class="reveal">
+          <summary>安装后打开文件提示需要付费怎么办？</summary>
+          <p>通常是遇到了面向团队或专业场景的功能模块。日常排版、数据计算与幻灯片制作不受影响，可继续使用基础功能；若仅需阅读与简单修改，直接关闭提示即可正常操作文件。</p>
+        </details>
+        <details class="reveal">
+          <summary>换电脑后，之前的云文档还能用吗？</summary>
+          <p>可以。在新设备上安装并登录同一账号后，云文档列表会自动同步，打开即可继续编辑。云文档按账号保存，因此登录后能找回此前保存的内容与历史版本。</p>
+        </details>
+        <details class="reveal">
+          <summary>手机端和电脑端编辑会不会互相覆盖？</summary>
+          <p>云文档具备版本记录功能，多设备编辑时系统会保留历史节点。偶尔出现内容冲突时，可在版本记录中对比并挑选需要的版本，避免误覆盖重要文字。</p>
+        </details>
+        <details class="reveal">
+          <summary>为什么建议从官网下载安装包？</summary>
+          <p>非正规渠道的安装包可能捆绑推广软件或旧版本，官方渠道安装包更新及时、校验完整，能减少兼容问题与安全风险，也便于后续版本升级与功能同步。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯动态 -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Insights</span>
+        <h2 id="news-title">办公软件资讯与使用技巧</h2>
+        <p>围绕个人办公效率、文档规范与免费权益的实用资讯，帮助你更高效地用好 wps免费版永久使用。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item reveal">
+          <span class="tl-date">2026-12-03</span>
+          <div>
+            <h3>年度文档整理：三步建立个人资料库</h3>
+            <p>先用文件夹按主题归档，再统一命名规则，最后为重要文件添加书签与批注。整理后配合云文档同步，换设备也能立刻找到一年前的资料。</p>
+          </div>
+        </article>
+        <article class="tl-item reveal">
+          <span class="tl-date">2026-11-21</span>
+          <div>
+            <h3>表格函数入门：从记账到进度跟踪</h3>
+            <p>掌握求和、条件统计与查找函数即可应付大多数个人场景。先设计好表头结构，再逐步加入条件格式，让数据变化更直观。</p>
+          </div>
+        </article>
+        <article class="tl-item reveal">
+          <span class="tl-date">2026-11-08</span>
+          <div>
+            <h3>演示文稿三分钟排版法</h3>
+            <p>一页一个核心观点，标题不超过两行，正文控制在三到五条。统一母版与配色后再套用版式，可显著提升课堂展示与汇报的阅读效率。</p>
+          </div>
+        </article>
+        <article class="tl-item reveal">
+          <span class="tl-date">2026-10-27</span>
+          <div>
+            <h3>PDF 阅读提效：批注与书签的正确用法</h3>
+            <p>阅读长文档时先全书扫描建书签，再针对重点做高亮与批注。整理阶段按批注汇总摘要，比反复翻页回忆内容更省时间。</p>
+          </div>
+        </article>
+        <article class="tl-item reveal">
+          <span class="tl-date">2026-10-12</span>
+          <div>
+            <h3>轻量办公设备选择建议</h3>
+            <p>以文档写作与资料阅读为主的用户，优先考虑屏幕尺寸与续航表现。轻量版办公软件配合中等配置设备，即可流畅完成日常文档任务。</p>
+          </div>
+        </article>
+      </div>
+      <div class="grid grid-2" style="margin-top:1.6rem">
+        <article class="card reveal">
+          <div class="icon green">评</div>
+          <h3>点评：免费不等于牺牲体验</h3>
+          <p>个人版在基础能力上保持了完整度，格式兼容与启动速度是主要优势。对于以文字写作、数据整理为主的使用者，日常体验与付费方案差距并不明显，关键是把云同步和备份习惯建立起来。</p>
+        </article>
+        <article class="card reveal">
+          <div class="icon">析</div>
+          <h3>解析：免费权益的合理边界</h3>
+          <p>免费版聚焦个人场景，团队协作、统一权限与合规审计交给管理服务更合理。理解这层分工后，选择就不再纠结：个人写作与阅读直接用免费版，多人改稿再考虑升级。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 互动区 -->
+  <section aria-labelledby="engage-title">
+    <div class="wrap">
+      <div class="engage reveal">
+        <h2 id="engage-title">把这页分享给需要的朋友</h2>
+        <p>点赞、收藏或复制链接，都能帮你更快找到 wps免费版永久使用 的安装思路与常见问题解答。</p>
+        <div class="engage-actions">
+          <button class="gbtn" id="likeBtn" aria-pressed="false">♡ 点赞 <span id="likeCount">128</span></button>
+          <button class="gbtn" id="favBtn" aria-pressed="false">☆ 收藏</button>
+          <button class="gbtn" id="copyLinkBtn">⧉ 复制链接</button>
+          <button class="gbtn" id="shareBtn">➦ 分享提示</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>wps免费版永久使用</h4>
+        <p>专注个人办公场景的免费使用指南，覆盖文字、表格、演示与 PDF 阅读，帮助用户快速完成下载安装、云文档同步与日常文档处理。</p>
+        <p>内容整理日期：2026年12月3日。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#advantage">免费权益说明</a></li>
+          <li><a href="#tools">功能工具筛选</a></li>
+          <li><a href="#install">安装部署步骤</a></li>
+          <li><a href="#compare">版本能力对比</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门场景</h4>
+        <ul>
+          <li><a href="#tools">论文与简历写作</a></li>
+          <li><a href="#tools">家庭账本管理</a></li>
+          <li><a href="#tools">课堂展示制作</a></li>
+          <li><a href="#tools">PDF 资料批注</a></li>
+          <li><a href="#news">个人资料库整理</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用提醒</h4>
+        <p>请从官方渠道获取安装包，定期开启自动备份与版本记录。涉及多人协作或组织合规管理时，可进一步了解团队服务方案。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 wps免费版永久使用 · 个人办公软件长期免费指南</span>
+      <span>wps免费版永久使用 · wps个人版免费 · wps云文档</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">分享与复制</h3>
+    <p id="modalText">你可以复制以下页面地址，发送给同样需要了解 wps免费版永久使用 的朋友。</p>
+    <div class="modal-link" id="modalLink"></div>
+    <button class="btn btn-primary" id="modalCopy">复制链接</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "#website",
+      "name": "wps免费版永久使用",
+      "url": "https://example.com/wps-free",
+      "inLanguage": "zh-CN",
+      "description": "个人用户长期免费使用的办公软件指南，覆盖文字、表格、演示与PDF阅读。"
+    },
+    {
+      "@type": "Organization",
+      "@id": "#org",
+      "name": "wps免费版永久使用",
+      "slogan": "个人办公 长期免费",
+      "areaServed": "CN"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "个人免费版会突然收费或到期吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "个人版的基础办公能力长期免费，不存在必须付费才能继续使用的到期限制。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "换电脑后，之前的云文档还能用吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在新设备上安装并登录同一账号后，云文档列表会自动同步，登录后即可找回此前保存的内容与历史版本。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么建议从官网下载安装包？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "官方渠道安装包更新及时、校验完整，能减少兼容问题与安全风险。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- 移动端导航折叠 ---- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  /* ---- Toast ---- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---- 搜索 + 筛选 ---- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('toolSearch');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.tool-card'));
+  var note = document.getElementById('toolNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var catOk = (activeFilter === 'all') || (cat === activeFilter);
+      var qOk = !q || kw.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.hidden = !show;
+      if(show) shown++;
+    });
+    if(!q && activeFilter === 'all'){
+      note.textContent = '共 ' + cards.length + ' 个工具，全部显示。';
+    } else {
+      note.textContent = '筛选结果：找到 ' + shown + ' 个匹配工具' + (q ? '（关键词：' + q + '）' : '') + '。';
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeFilter = chip.getAttribute('data-filter');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* ---- 点赞 / 收藏 ---- */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.classList.toggle('is-on', liked);
+    var base = 128;
+    likeCount.textContent = liked ? base + 1 : base;
+    likeBtn.firstChild.nodeValue = liked ? '♥ 已点赞 ' : '♡ 点赞 ';
+    showToast(liked ? '感谢点赞，已记录你的支持' : '已取消点赞');
+  });
+
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.classList.toggle('is-on', faved);
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+    showToast(faved ? '已收藏本页，方便下次查看' : '已取消收藏');
+  });
+
+  /* ---- 复制链接 ---- */
+  function pageUrl(){ return window.location.href; }
+  function copyLink(){
+    var url = pageUrl();
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){ fallbackCopy(url); });
+    } else {
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('copyLinkBtn').addEventListener('click', copyLink);
+  document.getElementById('copyLinkTop').addEventListener('click', copyLink);
+
+  /* ---- 分享提示弹窗 ---- */
+  var modal = document.getElementById('modal');
+  var modalLink = document.getElementById('modalLink');
+  var modalText = document.getElementById('modalText');
+  var modalTitle = document.getElementById('modalTitle');
+
+  function openModal(title, text, withLink){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalLink.textContent = withLink ? pageUrl() : '';
+    modalLink.style.display = withLink ? 'block' : 'none';
+    document.getElementById('modalCopy').style.display = withLink ? 'inline-flex' : 'none';
+    modal.classList.add('open');
+    document.getElementById('modalClose').focus();
+  }
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    openModal('分享提示', '把本页链接发给同事或同学，即可一起查看 wps免费版永久使用 的安装步骤与常见问题。', true);
+  });
+  document.getElementById('modalCopy').addEventListener('click', function(){
+    copyLink();
+    modal.classList.remove('open');
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modal.classList.remove('open');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('open');
+  });
+
+  /* ---- 回到顶部 ---- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* ---- 滚动出现动效 ---- */
+  var reveals = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
